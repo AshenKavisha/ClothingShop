@@ -1,0 +1,292 @@
+[
+  {
+    "name": "Classic Cotton T-Shirt",
+    "description": "Comfortable cotton t-shirt perfect for everyday wear. Made from 100% organic cotton with a relaxed fit.",
+    "category": "t-shirt",
+    "price": 29.99,
+    "currency": "USD",
+    "sizes": ["XS", "S", "M", "L", "XL", "XXL"],
+    "colors": [
+      { "name": "White", "hexCode": "#FFFFFF" },
+      { "name": "Black", "hexCode": "#000000" },
+      { "name": "Navy", "hexCode": "#1a237e" }
+    ],
+    "images": [
+      {
+        "url": "https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?w=400&h=400&fit=crop",
+        "alt": "Classic Cotton T-Shirt",
+        "isPrimary": true
+      }
+    ],
+    "brand": "StyleFit",
+    "material": "100% Organic Cotton",
+    "careInstructions": ["Machine wash cold", "Tumble dry low", "Do not bleach"],
+    "features": ["Soft cotton fabric", "Comfortable fit", "Durable construction"],
+    "fitType": "regular",
+    "gender": "unisex",
+    "tags": ["casual", "basic", "cotton", "everyday"],
+    "stock": 50,
+    "isActive": true
+  },
+  {
+    "name": "Slim Fit Jeans",
+    "description": "Modern slim-fit jeans with premium denim. Perfect balance of comfort and style with a contemporary cut.",
+    "category": "jeans",
+    "price": 79.99,
+    "currency": "USD",
+    "sizes": ["28", "30", "32", "34", "36", "38"],
+    "colors": [
+      { "name": "Dark Blue", "hexCode": "#1e3a8a" },
+      { "name": "Light Blue", "hexCode": "#3b82f6" },
+      { "name": "Black", "hexCode": "#000000" }
+    ],
+    "images": [
+      {
+        "url": "https://images.unsplash.com/photo-1542272604-787c3835535d?w=400&h=400&fit=crop",
+        "alt": "Slim Fit Jeans",
+        "isPrimary": true
+      }
+    ],
+    "brand": "StyleFit",
+    "material": "98% Cotton, 2% Elastane",
+    "careInstructions": ["Machine wash cold", "Hang dry", "Iron on low heat"],
+    "features": ["Slim fit", "Stretch fabric", "Five-pocket design"],
+    "fitType": "slim",
+    "gender": "men",
+    "tags": ["jeans", "denim", "slim", "casual"],
+    "stock": 30,
+    "isActive": true
+  },
+  {
+    "name": "Casual Button Shirt",
+    "description": "Versatile button-up shirt for work or casual occasions. Crafted from premium cotton with a modern fit.",
+    "category": "shirt",
+    "price": 49.99,
+    "currency": "USD",
+    "sizes": ["S", "M", "L", "XL", "XXL"],
+    "colors": [
+      { "name": "White", "hexCode": "#FFFFFF" },
+      { "name": "Light Blue", "hexCode": "#dbeafe" },
+      { "name": "Beige", "hexCode": "#f5f5dc" }
+    ],
+    "images": [
+      {
+        "url": "https://images.unsplash.com/photo-1596755094514-f87e34085b2c?w=400&h=400&fit=crop",
+        "alt": "Casual Button Shirt",
+        "isPrimary": true
+      }
+    ],
+    "brand": "StyleFit",
+    "material": "100% Cotton",
+    "careInstructions": ["Machine wash warm", "Iron as needed", "Dry clean optional"],
+    "features": ["Button-down collar", "Chest pocket", "Regular fit"],
+    "fitType": "regular",
+    "gender": "men",
+    "tags": ["shirt", "business", "casual", "cotton"],
+    "stock": 25,
+    "isActive": true
+  },
+  {
+    "name": "Summer Shorts",
+    "description": "Lightweight summer shorts perfect for warm weather. Made from breathable cotton blend with a comfortable fit.",
+    "category": "shorts",
+    "price": 34.99,
+    "currency": "USD",
+    "sizes": ["S", "M", "L", "XL"],
+    "colors": [
+      { "name": "Khaki", "hexCode": "#c3b091" },
+      { "name": "Navy", "hexCode": "#1a237e" },
+      { "name": "Olive", "hexCode": "#808000" }
+    ],
+    "images": [
+      {
+        "url": "https://images.unsplash.com/photo-1591195853828-11db59a44f6b?w=400&h=400&fit=crop",
+        "alt": "Summer Shorts",
+        "isPrimary": true
+      }
+    ],
+    "brand": "StyleFit",
+    "material": "60% Cotton, 40% Polyester",
+    "careInstructions": ["Machine wash cold", "Tumble dry medium", "Iron if needed"],
+    "features": ["Lightweight fabric", "Side pockets", "Drawstring waist"],
+    "fitType": "regular",
+    "gender": "men",
+    "tags": ["shorts", "summer", "casual", "comfortable"],
+    "stock": 40,
+    "isActive": true
+  },
+  {
+    "name": "Hoodie Sweatshirt",
+    "description": "Cozy hoodie sweatshirt perfect for layering. Made from soft cotton blend with a relaxed fit and kangaroo pocket.",
+    "category": "hoodie",
+    "price": 59.99,
+    "currency": "USD",
+    "sizes": ["S", "M", "L", "XL", "XXL"],
+    "colors": [
+      { "name": "Gray", "hexCode": "#6b7280" },
+      { "name": "Black", "hexCode": "#000000" },
+      { "name": "Navy", "hexCode": "#1a237e" }
+    ],
+    "images": [
+      {
+        "url": "https://images.unsplash.com/photo-1556821840-3a63f95609a7?w=400&h=400&fit=crop",
+        "alt": "Hoodie Sweatshirt",
+        "isPrimary": true
+      }
+    ],
+    "brand": "StyleFit",
+    "material": "80% Cotton, 20% Polyester",
+    "careInstructions": ["Machine wash cold", "Tumble dry low", "Do not iron design"],
+    "features": ["Soft fleece lining", "Kangaroo pocket", "Adjustable hood"],
+    "fitType": "loose",
+    "gender": "unisex",
+    "tags": ["hoodie", "sweatshirt", "casual", "warm"],
+    "stock": 35,
+    "isActive": true
+  },
+  {
+    "name": "Polo Shirt",
+    "description": "Classic polo shirt with a modern twist. Features moisture-wicking fabric and a comfortable collar design.",
+    "category": "polo",
+    "price": 39.99,
+    "currency": "USD",
+    "sizes": ["S", "M", "L", "XL"],
+    "colors": [
+      { "name": "White", "hexCode": "#FFFFFF" },
+      { "name": "Navy", "hexCode": "#1a237e" },
+      { "name": "Red", "hexCode": "#dc2626" }
+    ],
+    "images": [
+      {
+        "url": "https://images.unsplash.com/photo-1586790170083-2f9ceadc732d?w=400&h=400&fit=crop",
+        "alt": "Polo Shirt",
+        "isPrimary": true
+      }
+    ],
+    "brand": "StyleFit",
+    "material": "95% Cotton, 5% Elastane",
+    "careInstructions": ["Machine wash cold", "Hang dry", "Iron on low"],
+    "features": ["Moisture-wicking", "Collar design", "Side slits"],
+    "fitType": "regular",
+    "gender": "men",
+    "tags": ["polo", "sport", "casual", "collar"],
+    "stock": 20,
+    "isActive": true
+  },
+  {
+    "name": "Running Sneakers",
+    "description": "Lightweight running sneakers with advanced cushioning. Perfect for daily runs and athletic activities.",
+    "category": "shoes",
+    "price": 89.99,
+    "currency": "USD",
+    "sizes": ["7", "8", "9", "10", "11", "12"],
+    "colors": [
+      { "name": "White", "hexCode": "#FFFFFF" },
+      { "name": "Black", "hexCode": "#000000" },
+      { "name": "Blue", "hexCode": "#3b82f6" }
+    ],
+    "images": [
+      {
+        "url": "https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=400&h=400&fit=crop",
+        "alt": "Running Sneakers",
+        "isPrimary": true
+      }
+    ],
+    "brand": "StyleFit",
+    "material": "Synthetic mesh upper, rubber sole",
+    "careInstructions": ["Wipe clean with damp cloth", "Air dry", "Remove insoles to dry"],
+    "features": ["Breathable mesh", "Cushioned sole", "Lightweight design"],
+    "fitType": "regular",
+    "gender": "unisex",
+    "tags": ["shoes", "running", "athletic", "comfortable"],
+    "stock": 15,
+    "isActive": true
+  },
+  {
+    "name": "Denim Jacket",
+    "description": "Classic denim jacket with a vintage-inspired design. Perfect layering piece for any casual outfit.",
+    "category": "jacket",
+    "price": 69.99,
+    "currency": "USD",
+    "sizes": ["S", "M", "L", "XL", "XXL"],
+    "colors": [
+      { "name": "Light Blue", "hexCode": "#dbeafe" },
+      { "name": "Dark Blue", "hexCode": "#1e3a8a" },
+      { "name": "Black", "hexCode": "#000000" }
+    ],
+    "images": [
+      {
+        "url": "https://images.unsplash.com/photo-1551028719-00167b16eac5?w=400&h=400&fit=crop",
+        "alt": "Denim Jacket",
+        "isPrimary": true
+      }
+    ],
+    "brand": "StyleFit",
+    "material": "100% Cotton Denim",
+    "careInstructions": ["Machine wash cold", "Hang dry", "Iron on medium heat"],
+    "features": ["Classic cut", "Chest pockets", "Button closure"],
+    "fitType": "regular",
+    "gender": "unisex",
+    "tags": ["jacket", "denim", "vintage", "layering"],
+    "stock": 18,
+    "isActive": true
+  },
+  {
+    "name": "Summer Maxi Dress",
+    "description": "Elegant maxi dress perfect for summer occasions. Features a flowy silhouette and breathable fabric.",
+    "category": "dress",
+    "price": 54.99,
+    "currency": "USD",
+    "sizes": ["XS", "S", "M", "L", "XL"],
+    "colors": [
+      { "name": "Floral Print", "hexCode": "#fbbf24" },
+      { "name": "Navy", "hexCode": "#1a237e" },
+      { "name": "White", "hexCode": "#FFFFFF" }
+    ],
+    "images": [
+      {
+        "url": "https://images.unsplash.com/photo-1595777457583-95e059d581b8?w=400&h=400&fit=crop",
+        "alt": "Summer Maxi Dress",
+        "isPrimary": true
+      }
+    ],
+    "brand": "StyleFit",
+    "material": "100% Rayon",
+    "careInstructions": ["Hand wash cold", "Hang dry", "Iron on low"],
+    "features": ["Flowy silhouette", "Maxi length", "Sleeveless design"],
+    "fitType": "loose",
+    "gender": "women",
+    "tags": ["dress", "summer", "maxi", "elegant"],
+    "stock": 22,
+    "isActive": true
+  },
+  {
+    "name": "Wool Sweater",
+    "description": "Warm wool sweater perfect for cold weather. Features a classic crew neck design and soft merino wool.",
+    "category": "hoodie",
+    "price": 79.99,
+    "currency": "USD",
+    "sizes": ["XS", "S", "M", "L", "XL", "XXL"],
+    "colors": [
+      { "name": "Charcoal", "hexCode": "#374151" },
+      { "name": "Cream", "hexCode": "#fef3c7" },
+      { "name": "Burgundy", "hexCode": "#991b1b" }
+    ],
+    "images": [
+      {
+        "url": "https://images.unsplash.com/photo-1576566588028-4147f3842f27?w=400&h=400&fit=crop",
+        "alt": "Wool Sweater",
+        "isPrimary": true
+      }
+    ],
+    "brand": "StyleFit",
+    "material": "100% Merino Wool",
+    "careInstructions": ["Hand wash cold", "Lay flat to dry", "Do not wring"],
+    "features": ["Soft merino wool", "Crew neck", "Ribbed cuffs"],
+    "fitType": "regular",
+    "gender": "unisex",
+    "tags": ["sweater", "wool", "warm", "winter"],
+    "stock": 12,
+    "isActive": true
+  }
+]
